@@ -4,6 +4,8 @@
 
 # Setting Up TypeScript
 
+## Initialisation
+
 ```bash
 # In the project directory
 npm install typescript --save-dev
