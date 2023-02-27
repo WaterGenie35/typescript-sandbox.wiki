@@ -10,6 +10,9 @@
 # In the project directory
 npm install typescript --save-dev
 npx tsc --init
+
+# Update .gitignore
+node_modules
 ```
 
 ## Compilation
