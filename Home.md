@@ -1,7 +1,7 @@
-Welcome to the typescript-sandbox wiki!
+# Welcome to the typescript-sandbox wiki!
 
-# Content
+## Content
 
-## Project & Setup
+### Project & Setup
 
 - Setting Up a New TypeScript Project
