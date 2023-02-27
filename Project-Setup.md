@@ -28,3 +28,17 @@ build/**
 # Compile with
 npx tsc
 ```
+
+## Styling
+
+### Google TypeScript Style (GTS)
+
+All-in-one style guide, linter, and code corrector.
+
+```bash
+npm install gts --save-dev
+npx gts init
+```
+
+GTS adds several node scripts to `package.json` for convenience.
+E.g. `npm run clean`, `npm run compile`.
